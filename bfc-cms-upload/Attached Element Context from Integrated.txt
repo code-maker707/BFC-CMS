@@ -1,0 +1,74 @@
+Attached Element Context from Integrated Browser
+
+Element: p.text-xs.font-semibold.uppercase.tracking-[0.24em].text-indigo-300
+
+URL: http://localhost:3000/login
+
+HTML Path: html.inter_7b064e0d-module__MOT0tq__variable.plus_jakarta_sans_c20876cc-module__mUIWJW__variable.h-full.antialiased > body.min-h-full.flex.flex-col > div.relative.min-h-screen.overflow-hidden.bg-[#070B18].text-slate-100 > div.relative.mx-auto.grid.min-h-screen.w-full.max-w-6xl.items-center.gap-8.px-4.py-12.lg:grid-cols-[minmax(0,1fr)_minmax(380px,0.75fr)] > div.w-full.max-w-md.justify-self-center > div.mb-8.text-center > p.text-xs.font-semibold.uppercase.tracking-[0.24em].text-indigo-300
+
+Outer HTML:
+```html
+<p class="text-xs font-semibold uppercase tracking-[0.24em] text-indigo-300">Making dreams fullfil</p>
+```
+
+Dimensions:
+- top: 132px
+- left: 522px
+- width: 448px
+- height: 16px
+
+CSS:
+```css
+*, :after, :before, ::backdrop { box-sizing: border-box;
+    border: 0 solid;
+    margin: 0;
+    padding: 0; }
+.text-xs { font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height)); }
+.font-semibold { --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold); }
+.tracking-\[0\.24em\] { --tw-tracking: .24em;
+    letter-spacing: .24em; }
+.text-indigo-300 { color: var(--color-indigo-300); }
+.uppercase { text-transform: uppercase; }
+
+/* Inherited */
+.text-center { text-align: center }
+.text-slate-100 { color: var(--color-slate-100) }
+body { color: var(--foreground); font-family: var(--font-inter), Inter, sans-serif }
+html, :host { tab-size: 4; line-height: 1.5; font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"); font-feature-settings: var(--default-font-feature-settings, normal) }
+
+/* Resolved values */
+margin: 0px;
+padding: 0px;
+border: 0px solid lab(74.0235 8.54138 -41.6075);
+box-sizing: border-box;
+color: lab(74.0235 8.54138 -41.6075);
+display: block;
+font-family: Inter, "Inter Fallback", Inter, sans-serif;
+font-feature-settings: normal;
+font-size: 12px;
+font-weight: 600;
+height: 15.9766px;
+letter-spacing: 2.88px;
+line-height: 16px;
+margin-block-end: 0px /*UA*/;
+margin-block-start: 0px /*UA*/;
+margin-inline-end: 0px /*UA*/;
+margin-inline-start: 0px /*UA*/;
+tab-size: 4;
+text-align: center;
+text-transform: uppercase;
+unicode-bidi: isolate /*UA*/;
+width: 447.988px;
+
+/* CSS variables */
+--color-indigo-300: lab(74.0235% 8.54138 -41.6075);
+--text-xs--line-height: calc(1 / .75);
+--default-font-family: "Inter", "Inter Fallback";
+--font-inter: "Inter", "Inter Fallback";
+--font-weight-semibold: 600;
+--color-slate-100: lab(96.286% -.852466 -2.46847);
+--text-xs: .75rem;
+--foreground: #0f172a;
+```
