@@ -2,13 +2,13 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Complaint Management System",
-    short_name: "Complaints",
+    name: "BFC Complaint Management System",
+    short_name: "BFC CMS",
     description: "Submit and track complaints in real time",
     start_url: "/",
     display: "standalone",
-    background_color: "#070B18",
-    theme_color: "#4F46E5",
+    background_color: "#f8fafc",
+    theme_color: "#4f46e5",
     icons: [
       {
         src: "/icon-192.png",
