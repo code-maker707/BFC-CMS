@@ -462,6 +462,15 @@ export function DashboardShell({
     return days;
   }, [visible]);
 
+  const categoryData = useMemo(() => {
+    const counts = new Map<string, number>();
+    visible.forEach((c) => {
+      counts.set(c.category, (counts.get(c.category) ?? 0) + 1);
+    });
+    return Array.from(counts.entries())
+      .map(([name, value]) => ({ name, value }))
+      .sort((a, b) => b.value - a.value);
+  }, [visible]);
 
   return (
     <div className="dashboard-surface min-h-screen text-slate-900">
